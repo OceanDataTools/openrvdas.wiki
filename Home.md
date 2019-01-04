@@ -59,7 +59,7 @@ Most OpenRVDAS documentation is gathered in the [docs/](https://github.com/david
 
 ## Installation
 
-OpenRVDAS is written primarily in Python 3.[^1] There are currently installation scripts for CentOS 7 and Ubuntu 16, but it may be manually installed on other systems. Please refer to [INSTALL.md](https://github.com/davidpablocohn/openrvdas/blob/master/INSTALL.md) for details.
+OpenRVDAS is written primarily in Python 3.<sup>[1](#footnote_1)</sup> There are currently installation scripts for CentOS 7 and Ubuntu 16, but it may be manually installed on other systems. Please refer to [INSTALL.md](https://github.com/davidpablocohn/openrvdas/blob/master/INSTALL.md) for details.
 
 ## Contributing
 
@@ -131,4 +131,4 @@ Creative Commons (CC) Attribution-NonCommercial licence.
   SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
   ```
 
-[^1]: Recommended version of Python is 3.6 or higher, but most listener     code has been verified to run on 3.5 and higher. Server code such as     logger\_runner.py and logger\_manager.py may experience problems on     3.5 due to changes in the async module.
+<a name="footnote_1">1</a>: Recommended version of Python is 3.6 or higher, but most listener     code has been verified to run on 3.5 and higher. Server code such as     logger\_runner.py and logger\_manager.py may experience problems on     3.5 due to changes in the async module.
