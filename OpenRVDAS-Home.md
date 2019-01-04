@@ -1,5 +1,3 @@
-# OpenRVDAS
-
 ## Overview
 
 The Open Research Vessel Data Acquisition System (OpenRVDAS) is a
