@@ -1,4 +1,4 @@
-## Overview
+## OpenRVDAS Overview
 
 The Open Research Vessel Data Acquisition System (OpenRVDAS) is a
 software framework used for building custom data acquisition systems
